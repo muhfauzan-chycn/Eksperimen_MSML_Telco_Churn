@@ -1,0 +1,22 @@
+artifact_path: "file:C:/Users/muhfo/.Fzn/\U0001F4DA \u2551 LIBRARY/_Course/_Dicoding/Asah/_Repo._ILT_Submission/Submission_4._Eksperimen_MSML/mlruns/0/models/m-61c16eae193147269f3fb5718e438ce0/artifacts"
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.7
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.5.1
+mlflow_version: 3.7.0
+model_id: m-61c16eae193147269f3fb5718e438ce0
+model_size_bytes: 1786
+model_uuid: m-61c16eae193147269f3fb5718e438ce0
+prompts: null
+run_id: 77bf5715f72e41cab08903f3465e1495
+utc_time_created: '2025-12-15 12:08:35.929930'
